@@ -1,0 +1,6 @@
+{
+  "name": "My2027Vision – Your Year, Your Vision, Your Journey",
+  "description": "A private, multilingual personal growth and goal planning web application for 2027 featuring New Year wishes with text-to-speech, a downloadable Vision Board, monthly and long-term planners, challenges, bucket list, and a letter to your future self.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
